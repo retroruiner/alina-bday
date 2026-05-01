@@ -398,8 +398,50 @@ body {
 }
 
 /* ─── Responsive ────────────────────────────────────────────── */
-@media (max-width: 600px) {
-  .card { padding: 2rem 1.25rem; }
-  .gallery { grid-template-columns: 1fr 1fr; }
-  .wishes-grid { grid-template-columns: 1fr 1fr; }
+
+/* Tablet */
+@media (max-width: 768px) {
+  .gallery { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+  .wishes-grid { grid-template-columns: repeat(2, 1fr); }
+
+  .message-section { padding: 3.5rem 1.25rem; }
+  .gallery-section  { padding: 3.5rem 1.25rem; }
+  .wishes-section   { padding: 3.5rem 1.25rem; }
+}
+
+/* Phone */
+@media (max-width: 480px) {
+  /* Landing button — easier to tap */
+  .main-btn {
+    padding: 1rem 2.2rem;
+    font-size: 1.1rem;
+  }
+  .landing-hint { font-size: 1rem; }
+
+  /* Hero — tighter spacing */
+  .hero { padding: 1.5rem 1rem; min-height: 100svh; }
+  .balloons { font-size: 2.2rem; }
+  .hero-sub { font-size: 1.1rem; }
+
+  /* Message card */
+  .card { padding: 1.75rem 1rem; border-radius: 18px; }
+  .card-icon { font-size: 2.4rem; margin-bottom: 1rem; }
+  .message-text { font-size: 1rem; line-height: 1.75; }
+
+  /* Gallery — 1 column on narrow phones */
+  .gallery { grid-template-columns: 1fr; gap: 1rem; }
+  .gallery-section { padding: 3rem 1rem; }
+
+  /* Wishes — 2 columns but smaller padding */
+  .wishes-grid { grid-template-columns: repeat(2, 1fr); gap: 0.9rem; }
+  .wish-card { padding: 1.4rem 1rem; }
+  .wish-emoji { font-size: 2rem; }
+  .wishes-section { padding: 3rem 1rem; }
+
+  /* Section titles */
+  .section-title { margin-bottom: 1.75rem; }
+
+  /* Disable hover lift on touch (finger, not cursor) */
+  .photo-card:hover  { transform: none; box-shadow: none; }
+  .wish-card:hover   { transform: none; box-shadow: none; }
 }
