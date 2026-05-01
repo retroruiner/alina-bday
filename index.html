@@ -3,110 +3,119 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>С Днём Рождения, Алина! 🎂</title>
+  <title>С Днём Рождения, Алина 🌸</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
 
-  <!-- Floating hearts background -->
-  <div class="hearts-bg" id="heartsBg"></div>
+  <!-- Grain texture overlay -->
+  <div class="grain" aria-hidden="true"></div>
 
-  <!-- Confetti container -->
-  <div class="confetti-container" id="confettiContainer"></div>
+  <!-- Aurora background orbs -->
+  <div class="aurora" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="orb orb-4"></div>
+    <div class="orb orb-5"></div>
+  </div>
 
-  <!-- ── LANDING SCREEN ── -->
+  <!-- Floating hearts -->
+  <div class="hearts-bg" id="heartsBg" aria-hidden="true"></div>
+
+  <!-- Custom cursor dot -->
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+
+  <!-- Confetti -->
+  <div class="confetti-container" id="confettiContainer" aria-hidden="true"></div>
+
+  <!-- ── LANDING ─────────────────────────────────────────── -->
   <section class="landing" id="landing">
     <div class="landing-content">
-      <p class="landing-hint">Для тебя...</p>
-      <button class="main-btn" id="mainBtn">
-        <span class="btn-text">Нажми на меня</span>
-        <span class="btn-glow"></span>
-      </button>
+      <p class="landing-eyebrow">✦ &nbsp; для тебя &nbsp; ✦</p>
+      <p class="landing-hint">что-то приятное ждёт внутри</p>
+
+      <div class="btn-wrapper">
+        <div class="btn-ring"></div>
+        <button class="main-btn" id="mainBtn">
+          <span class="btn-shimmer"></span>
+          <span class="btn-text">Нажми на меня</span>
+        </button>
+      </div>
     </div>
   </section>
 
-  <!-- ── MAIN CONTENT ── -->
+  <!-- ── MAIN CONTENT ────────────────────────────────────── -->
   <main class="content hidden" id="content">
 
     <!-- Hero -->
     <section class="hero">
       <div class="hero-inner">
-        <div class="balloons">
-          <span>🎈</span><span>🎀</span><span>🎈</span>
-        </div>
+        <p class="hero-eyebrow">✦ &nbsp; С Днём Рождения &nbsp; ✦</p>
         <h1 class="hero-title">
-          С Днём<br/>Рождения,<br/>
-          <span class="name">Алина!</span>
+          <span class="hero-line">Алина,</span>
+          <span class="hero-line hero-line-italic">ты моя</span>
+          <span class="hero-line hero-line-gradient">вселенная</span>
         </h1>
-        <p class="hero-sub">Сегодня особенный день ✨</p>
+        <p class="hero-sub" id="heroSub"></p>
       </div>
+      <div class="scroll-hint" aria-hidden="true"><span></span></div>
     </section>
 
     <!-- Message -->
     <section class="message-section">
-      <div class="card message-card">
-        <div class="card-icon">💌</div>
+      <div class="deco-divider">✦ &nbsp; ✦ &nbsp; ✦</div>
+      <div class="message-card tilt-card reveal">
+        <span class="card-icon">💌</span>
+        <h2 class="card-title">Дорогая Алина</h2>
         <p class="message-text">
-          Ты удивительная, красивая и самая любимая.<br/>
-          Пусть этот день будет таким же ярким, как ты сама.<br/>
-          Желаю тебе счастья, смеха и всего самого лучшего!<br/><br/>
-          Люблю тебя ❤️
+          Ты удивительная, красивая и самая любимая.<br />
+          Пусть этот день будет таким же ярким, как ты сама.<br />
+          Желаю тебе счастья, смеха и всего самого лучшего!<br /><br />
+          Люблю тебя безмерно&nbsp;❤️
         </p>
       </div>
     </section>
 
-    <!-- Photo gallery -->
+    <!-- Gallery -->
     <section class="gallery-section">
-      <h2 class="section-title">Наши моменты 📸</h2>
+      <div class="deco-divider">✦ &nbsp; ✦ &nbsp; ✦</div>
+      <h2 class="section-title">Наши моменты</h2>
       <div class="gallery">
 
-        <div class="photo-card">
-          <!-- Replace src with your image path, e.g. src="photos/photo1.jpg" -->
-          <div class="photo-placeholder">
-            <span class="placeholder-icon">🖼️</span>
-            <span class="placeholder-label">Фото 1</span>
-          </div>
-          <p class="photo-caption">Подпись к фото 1</p>
+        <div class="photo-card tilt-card reveal">
+          <img src="photos/photo1.png" class="photo-img" alt="Фото 1" />
+          <p class="photo-caption">🇫🇷 Мы в Лилле</p>
         </div>
 
-        <div class="photo-card">
-          <div class="photo-placeholder">
-            <span class="placeholder-icon">🖼️</span>
-            <span class="placeholder-label">Фото 2</span>
-          </div>
-          <p class="photo-caption">Подпись к фото 2</p>
+        <div class="photo-card tilt-card reveal">
+          <img src="photos/photo2.png" class="photo-img" alt="Фото 2" />
+          <p class="photo-caption">🇭🇺 Мы в Будапеште</p>
         </div>
 
-        <div class="photo-card">
-          <div class="photo-placeholder">
-            <span class="placeholder-icon">🖼️</span>
-            <span class="placeholder-label">Фото 3</span>
-          </div>
-          <p class="photo-caption">Подпись к фото 3</p>
+        <div class="photo-card tilt-card reveal">
+          <img src="photos/photo3.png" class="photo-img" alt="Фото 3" />
+          <p class="photo-caption">🇦🇹 Мы в Вене</p>
         </div>
 
-        <div class="photo-card">
-          <div class="photo-placeholder">
-            <span class="placeholder-icon">🖼️</span>
-            <span class="placeholder-label">Фото 4</span>
-          </div>
-          <p class="photo-caption">Подпись к фото 4</p>
+        <div class="photo-card tilt-card reveal">
+          <img src="photos/photo4.png" class="photo-img" alt="Фото 4" />
+          <p class="photo-caption">🇲🇨 Мы в Монако</p>
         </div>
 
-        <div class="photo-card">
-          <div class="photo-placeholder">
-            <span class="placeholder-icon">🖼️</span>
-            <span class="placeholder-label">Фото 5</span>
-          </div>
-          <p class="photo-caption">Подпись к фото 5</p>
+        <div class="photo-card tilt-card reveal">
+          <img src="photos/photo5.png" class="photo-img" alt="Фото 5" />
+          <p class="photo-caption">🇫🇷 Мы в Эзе</p>
         </div>
 
-        <div class="photo-card">
-          <div class="photo-placeholder">
-            <span class="placeholder-icon">🖼️</span>
-            <span class="placeholder-label">Фото 6</span>
-          </div>
-          <p class="photo-caption">Подпись к фото 6</p>
+        <div class="photo-card tilt-card reveal">
+          <img src="photos/photo6.png" class="photo-img" alt="Фото 6" />
+          <p class="photo-caption">🇫🇷 Мы в Париже</p>
         </div>
 
       </div>
@@ -114,39 +123,44 @@
 
     <!-- Wishes -->
     <section class="wishes-section">
-      <h2 class="section-title">Мои пожелания 🌟</h2>
+      <div class="deco-divider">✦ &nbsp; ✦ &nbsp; ✦</div>
+      <h2 class="section-title">Мои пожелания</h2>
       <div class="wishes-grid">
-        <div class="wish-card">
+
+        <div class="wish-card tilt-card reveal">
           <span class="wish-emoji">💖</span>
           <h3>Любовь</h3>
           <p>Пусть каждый день будет наполнен теплом и заботой</p>
         </div>
-        <div class="wish-card">
+        <div class="wish-card tilt-card reveal">
           <span class="wish-emoji">🌺</span>
           <h3>Счастье</h3>
           <p>Улыбайся каждое утро и засыпай с лёгким сердцем</p>
         </div>
-        <div class="wish-card">
+        <div class="wish-card tilt-card reveal">
           <span class="wish-emoji">✨</span>
           <h3>Мечты</h3>
           <p>Все твои мечты сбываются одна за другой</p>
         </div>
-        <div class="wish-card">
+        <div class="wish-card tilt-card reveal">
           <span class="wish-emoji">🎯</span>
           <h3>Успех</h3>
-          <p>Всё, к чему стремишься, — обязательно получится</p>
+          <p>Всё, к чему стремишься — обязательно получится</p>
         </div>
+
       </div>
     </section>
 
     <!-- Footer -->
     <footer class="footer">
+      <p class="footer-deco">✦</p>
       <p>Сделано с ❤️ специально для тебя</p>
       <p class="footer-date">1 мая 2026</p>
     </footer>
 
   </main>
 
+  <script src="https://cdn.jsdelivr.net/npm/twemoji@14.0.2/dist/twemoji.min.js" crossorigin="anonymous"></script>
   <script src="script.js"></script>
 </body>
 </html>
